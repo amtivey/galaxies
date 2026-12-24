@@ -34,6 +34,8 @@
   #setup { top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(560px, calc(100% - 32px)); max-height: calc(100% - 32px); overflow: auto; }
   #setup h1 { font-size: 18px; margin: 0 0 6px; }
   #setup p { color: var(--dim); margin: 0 0 12px; font-size: 13px; }
+  #setup p.legal { font-size: 11px; margin: -6px 0 12px; }
+  #setup p.legal a { color: inherit; }
   fieldset { border: 1px solid var(--line); border-radius: 6px; margin: 0 0 10px; padding: 8px 10px; }
   legend { color: var(--accent); padding: 0 4px; }
   .row { display: flex; gap: 10px; flex-wrap: wrap; margin: 4px 0; align-items: center; }
@@ -76,6 +78,7 @@
 <form id="setup" class="panel">
   <h1>Colliding Galaxies</h1>
   <p>After Andrew Rankin, <i>Acorn User</i>, July 1989. The target is a disc of stars in circular orbit (rings from 10 to 30 units) around a nucleus of 5 mass units at the origin. The intruder is a single point mass. Only the two nuclei exert gravity.</p>
+  <p class="legal">© 2026 Mat Tivey · <a href="https://github.com/amtivey/galaxies/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a></p>
   <fieldset>
     <legend>Starting values</legend>
     <div class="row">
